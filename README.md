@@ -1,6 +1,6 @@
 # G HUB Access (NVDA add-on)
 
-> Status: preliminary (0.4.0). Tested with NVDA 2026.3 and Logitech G HUB 2025.9 with the Astro A50 X headset.
+> Version 0.4.0. Tested with NVDA 2026.3 and Logitech G HUB 2025.9 with the Astro A50 X headset.
 
 [العربية](#العربية) | [English](#english)
 
