@@ -76,4 +76,4 @@ GPL الإصدار 2، مثل NVDA.
 
 ---
 
-Author: Mohammed Al-Fehaida
+Author: Mohammed Alfehaida
